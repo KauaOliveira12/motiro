@@ -66,6 +66,7 @@ Via FTP ou Gerenciador de Arquivos da hospedagem:
 |---|---|
 | `index.html` | Página principal com hero, MVV, ações, equipe e localização |
 | `quem-somos.html` | História da startup + ações de extensão detalhadas |
+| `acao.html` | Oficinas realizadas: fotos e PDFs (arquivos em `assets/oficina/`) |
 | `personas.html` | Perfis completos dos 5 integrantes da equipe |
 | `contato.html` | Formulário com validação JS + envio via PHP + MySQL |
 

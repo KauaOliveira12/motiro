@@ -12,7 +12,7 @@
 define('DB_HOST',   'localhost');
 define('DB_NOME',   'computacao_motiro');   // Nome do banco que você criou no cPanel
 define('DB_USUARIO','computacao_motiro_admin');  // Usuario do banco no cPanel
-define('DB_SENHA',  'motiro1234#');    // Senha do usuario do banco
+define('DB_SENHA',  'SUA_SENHA');    // Senha do usuario do banco
 
 /**
  * E-mail do Scrum Master (destinatário das mensagens de contato)

@@ -924,12 +924,103 @@ footer {
 .alert-error   { background: #FFEBEE; border: 1px solid #EF9A9A; color: #C62828; }
 
 /* ────────────────────────────────────────────
+   AÇÃO – Oficinas, galeria e materiais
+──────────────────────────────────────────── */
+.oficina-texto { font-size: 1.05rem; max-width: 680px; margin: 0 auto; }
+.oficina-local { margin-top: 16px; font-weight: 600; color: var(--verde-primario); }
+.oficina-temas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; }
+.oficina-temas li {
+  padding: 6px 16px;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  background: var(--branco);
+  color: var(--verde-primario);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.oficina-subtitulo { color: var(--verde-primario); margin: 56px 0 24px; }
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 45%), 1fr));
+  gap: 14px;
+}
+.galeria a {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--verde-suave);
+}
+.galeria img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.galeria a:hover img { transform: scale(1.04); }
+.galeria a:focus-visible,
+.material-card:focus-visible { outline: 3px solid var(--verde-vivo); outline-offset: 3px; }
+
+.materiais-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  text-align: left;
+}
+.material-card {
+  width: 365px;
+  max-width: 100%;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: var(--transicao);
+}
+.material-card:hover { box-shadow: 0 12px 40px var(--sombra); border-color: var(--verde-claro); }
+.material-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  padding: 16px;
+  background: var(--verde-xsuave);
+  border-bottom: 1px solid var(--borda);
+}
+.material-card div { padding: 24px 28px 28px; }
+.material-card h3 { color: var(--verde-primario); margin-bottom: 8px; }
+
+.foto-dialog {
+  margin: auto;
+  padding: 0;
+  border: none;
+  max-width: 94vw;
+  background: transparent;
+}
+.foto-dialog::backdrop { background: rgba(13, 31, 14, 0.9); }
+.foto-dialog img { max-width: 94vw; max-height: 80vh; margin: 0 auto; border-radius: var(--radius); }
+.foto-controles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0 4px;
+  color: var(--branco);
+}
+.foto-controles button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 999px;
+  background: var(--branco);
+  color: var(--verde-primario);
+  font: 600 0.95rem var(--fonte-corpo);
+  cursor: pointer;
+}
+
+/* ────────────────────────────────────────────
    RESPONSIVO
 ──────────────────────────────────────────── */
 @media (max-width: 1024px) {
   .equipe-grid { grid-template-columns: repeat(3, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
   .personas-grid { grid-template-columns: repeat(2, 1fr); }
+  .navbar-nav { gap: 2px; }
+  .navbar-nav a { padding: 8px 11px; white-space: nowrap; }
+  .navbar-logo-text { white-space: nowrap; }
 }
 
 @media (max-width: 768px) {
